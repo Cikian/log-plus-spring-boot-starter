@@ -1,0 +1,34 @@
+{
+  "properties": [
+    {
+      "name": "log-plus.enabled",
+      "type": "java.lang.Boolean",
+      "description": "是否启用日志记录功能",
+      "defaultValue": true
+    },
+    {
+      "name": "log-plus.auto-create-tables",
+      "type": "java.lang.Boolean",
+      "description": "是否自动创建日志表",
+      "defaultValue": true
+    },
+    {
+      "name": "log-plus.banner",
+      "type": "java.lang.Boolean",
+      "description": "是否打印banner",
+      "defaultValue": true
+    },
+    {
+      "name": "log-plus.table-prefix",
+      "type": "java.lang.String",
+      "description": "日志表前缀",
+      "defaultValue": "lp_"
+    },
+    {
+      "name": "log-plus.operator-strategy",
+      "type": "cn.cikian.logPlus.config.LogPlusProperties$OperatorStrategy",
+      "description": "操作人获取策略",
+      "defaultValue": "request"
+    }
+  ]
+}
